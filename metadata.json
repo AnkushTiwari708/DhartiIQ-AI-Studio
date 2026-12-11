@@ -1,0 +1,6 @@
+{
+  "name": "DhartiIQ",
+  "description": "Smart Insight, for Better Farming. AI-powered Agriculture Intelligence Platform focused on Madhya Pradesh, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
